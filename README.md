@@ -76,7 +76,7 @@ jupyter lab notebooks/
 - **專案與模型**：Foundry 專案須位於 [Harness 支援的區域](https://learn.microsoft.com/azure/foundry/agents/concepts/limits-quotas-regions#microsoft-copilot-harness-preview)，並具備可用的 chat 模型部署與 `azure-ai-projects>=2.9.0`。
 - **使用者權限**：透過 Microsoft Entra ID（`az login`）認證，呼叫者需具專案 **Foundry User**；建立資源與授予 Agent 角色另需相應建立／授權權限。
 - **Agent 檔案與 Toolbox 權限**：雲端檔案回傳與呼叫 Toolbox 需為 Agent 的 `instance_identity.principal_id` 指派同專案 **Foundry User**（`02a`、`02b`、`04b`、`05` 均有對應檢查或授權步驟）。
-- **案例 04 遠端 MCP（選配）**：將 `src/product_mcp_server.py`（見 `deploy/mcp.Dockerfile`）部署於 HTTPS 並建立專案 `RemoteTool` 連線，填入 `.env` 的 `FOUNDRY_MCP_CONNECTION`。
+- **案例 04 遠端 MCP（選配）**：共用講師專案時直接沿用既有連線；在自有訂閱獨立部署請見 [deploy/README.md](deploy/README.md)（透過 `deploy/mcp.Dockerfile` 部署至 Azure Container Apps 並建立 `RemoteTool` 連線，填入 `.env` 的 `FOUNDRY_MCP_CONNECTION`）。
 - **Portal Trace**：於 Foundry Portal 的 **Build → Observe → Traces**，依各格輸出的 Agent、UTC 時間與 response／conversation ID 核對同一次執行（需已連結 Application Insights 並具備讀取權限）。
 
 ## 常見問題排查
