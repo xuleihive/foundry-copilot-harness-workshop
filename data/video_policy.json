@@ -1,0 +1,17 @@
+{
+  "description": "可信固定政策，與模型輸出的分鏡分開存放；內容為教學模擬。",
+  "marketing_brief": "以 4 秒介紹虛構產品 Synthetic Ultralight 14，不得聲稱任何真實產品的規格或效能。",
+  "product": "Synthetic Ultralight 14（虛構產品）",
+  "brand_voice": "清楚、簡潔、不誇大；明確指出為合成示範。",
+  "allowed_claim_ids": ["C1", "C2"],
+  "approved_claims": {
+    "C1": "Demo laptop. Synthetic product.",
+    "C2": "16 GB demo memory."
+  },
+  "approved_descriptions": {
+    "C1": "藍色背景，顯示虛構產品字卡",
+    "C2": "綠色背景，顯示示範記憶體字卡"
+  },
+  "approved_assets": {"C1": "blue", "C2": "green"},
+  "expected_duration": 4
+}

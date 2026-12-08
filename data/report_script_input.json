@@ -1,0 +1,21 @@
+{
+  "description": "固定合成輸入，供 Skill 隨包腳本套版；此檔不是 Agent 預錄輸出。",
+  "evidence": [
+    {"id": "E1", "value": "300000", "source": "data/sales.csv（合成資料；銷售額）", "date": "2026-01-15"},
+    {"id": "E2", "value": "9", "source": "data/sales.csv（合成資料；銷售件數）", "date": "2026-01-15"},
+    {"id": "E3", "value": "2", "source": "data/sales.csv（合成資料；退貨件數）", "date": "2026-01-15"}
+  ],
+  "required_evidence_ids": ["E1", "E2", "E3"],
+  "report": {
+    "title": "合成銷售報告｜雲端腳本示範",
+    "summary": {"text": "合成資料記錄銷售額 300000、銷售 9 件及退貨 2 件。", "evidence_ids": ["E1", "E2", "E3"]},
+    "metrics": [
+      {"name": "銷售額", "value": "300000", "evidence_ids": ["E1"]},
+      {"name": "銷售件數", "value": "9", "evidence_ids": ["E2"]},
+      {"name": "退貨件數", "value": "2", "evidence_ids": ["E3"]}
+    ],
+    "findings": [{"text": "樣本包含 2 件退貨，原因尚待補充。", "evidence_ids": ["E3"]}],
+    "recommendations": [{"text": "補齊退貨原因再評估後續行動。", "evidence_ids": ["E3"]}],
+    "missing_information": [{"text": "退貨原因與同期比較資料待補。", "evidence_ids": ["E3"]}]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "evidence": [
+    {"id": "E1", "value": "300000", "source": "data/sales.csv（合成資料；銷售額）", "date": "2026-01-15"},
+    {"id": "E2", "value": "9", "source": "data/sales.csv（合成資料；銷售件數）", "date": "2026-01-15"},
+    {"id": "E3", "value": "2", "source": "data/sales.csv（合成資料；退貨件數）", "date": "2026-01-15"}
+  ],
+  "required_evidence_ids": ["E1", "E2", "E3"]
+}

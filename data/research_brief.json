@@ -1,0 +1,7 @@
+{
+  "market": "台灣",
+  "category": "輕薄筆記型電腦",
+  "products": ["Microsoft Surface Laptop 7 (13.8-inch)", "Apple MacBook Air 13 吋 M3"],
+  "fields": ["記憶體", "儲存容量", "重量"],
+  "source_policy": "優先使用產品品牌的台灣官方規格頁；實際規格依型號與市場而異，無法核實時標為待確認。"
+}

@@ -1,0 +1,13 @@
+{
+  "description": "獨立人工核對的固定合成資料預期結果",
+  "units": 9,
+  "revenue": "300000",
+  "returns": 2,
+  "net_units": 7,
+  "groups": [
+    {"sku": "DEMO-DESKTOP-002", "channel": "線上", "units": 2, "revenue": "80000", "returns": 0, "net_units": 2},
+    {"sku": "DEMO-DESKTOP-002", "channel": "門市", "units": 1, "revenue": "40000", "returns": 1, "net_units": 0},
+    {"sku": "DEMO-LAPTOP-001", "channel": "線上", "units": 4, "revenue": "120000", "returns": 1, "net_units": 3},
+    {"sku": "DEMO-LAPTOP-001", "channel": "門市", "units": 2, "revenue": "60000", "returns": 0, "net_units": 2}
+  ]
+}

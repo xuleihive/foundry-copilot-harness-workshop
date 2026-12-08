@@ -1,0 +1,50 @@
+{
+  "topic": "Satya Nadella 在 Microsoft Ignite 2026 開場演講的三項企業 AI 原則",
+  "event_date": "2026-11-17",
+  "accessed_date": "2026-12-08",
+  "scope": "近期可核實的官方演講；不宣稱這是截至查閱日的所有場合中最後一次發言。",
+  "verification": "對照 Microsoft 官方演講整理稿與 Microsoft Source 的官方報導搜尋索引。直接網頁抓取受目前網路限制；未假稱已觀看原始影片。",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Ignite 2026: Building the frontier ecosystem",
+      "publisher": "The Official Microsoft Blog",
+      "date": "2026-11-17",
+      "url": "https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/"
+    },
+    {
+      "id": "S2",
+      "title": "Microsoft Ignite 2026: Empowering human ambition, intelligence and trust",
+      "publisher": "Microsoft Source",
+      "date": "2026-11-17",
+      "url": "https://news.microsoft.com/source/2026/11/17/microsoft-ignite-2026-empowering-human-ambition-intelligence-and-trust/"
+    },
+    {
+      "id": "S3",
+      "title": "Microsoft Ignite — Satya Nadella — November 17, 2026 transcript",
+      "publisher": "Microsoft",
+      "date": "2026-11-17",
+      "url": "https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "演講將人的抱負與目標置於 AI 轉型中心。",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "id": "C2",
+      "text": "組織應保有對自身智慧與學習的控制；官方整理稿將組織智慧描述為可持續建立與控制的資產。",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "id": "C3",
+      "text": "演講把信任列為原則，並提到觀察 AI 行為、獨立驗證其行動，以及控制允許執行的動作。",
+      "source_ids": ["S1", "S2"]
+    }
+  ],
+  "interpretation_notice": "規格、品牌規則、Agent 邊界、審批與工作坊建議是本片的原創實務解讀，不是講者對特定企業的原話或特定指示。",
+  "voice_notice": "使用 Azure Speech 的一般合成聲音，不模仿 Satya，不使用其原始聲音。",
+  "copyright_notice": "使用原創中文歸納與原創圖解，不重製演講影音或大段講稿。"
+}

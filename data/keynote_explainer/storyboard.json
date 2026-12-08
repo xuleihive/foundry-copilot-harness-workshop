@@ -1,0 +1,88 @@
+{
+  "title": "Satya Ignite 2026｜企業 AI 的三個關鍵",
+  "event_date": "2026-11-17",
+  "voice": "zh-TW-HsiaoChenNeural",
+  "speech_rate": "+8%",
+  "segments": [
+    {
+      "id": "intro_01",
+      "section": "opening",
+      "headline": "AI 的進步，如何成為組織能力？",
+      "text": "這次解讀納德拉在二〇二六年十一月十七日，微軟 Ignite 的開場演講。",
+      "kind": "source",
+      "claim_ids": ["C1", "C2", "C3"]
+    },
+    {
+      "id": "intro_02",
+      "section": "opening",
+      "headline": "抓住三個方向，不追逐名詞",
+      "text": "我們抓三個方向：人的目標、組織的智慧，以及可信的執行。",
+      "kind": "analysis",
+      "claim_ids": ["C1", "C2", "C3"]
+    },
+    {
+      "id": "ambition_01",
+      "section": "ambition",
+      "headline": "01｜先定義人的目標",
+      "text": "第一，把人的目標放在中心。官方講稿，把人的抱負列為首要原則。",
+      "kind": "source",
+      "claim_ids": ["C1"]
+    },
+    {
+      "id": "ambition_02",
+      "section": "ambition",
+      "headline": "任務與驗收，先於 Agent 自主性",
+      "text": "我的解讀是：先定義誰要完成什麼任務，以及怎樣算成功，再決定讓 Agent 做哪一步。",
+      "kind": "analysis",
+      "claim_ids": ["C1"]
+    },
+    {
+      "id": "intelligence_01",
+      "section": "intelligence",
+      "headline": "02｜掌握組織的智慧與學習",
+      "text": "第二，掌握組織的智慧與學習。官方稿強調，企業要能建立、保留，並控制自己的智慧資產。",
+      "kind": "source",
+      "claim_ids": ["C2"]
+    },
+    {
+      "id": "intelligence_02",
+      "section": "intelligence",
+      "headline": "把規格、規則與證據連起來",
+      "text": "以產品團隊為例，可以把規格、品牌規則和審查依據，管理成可追溯的資產。這是我們的實務延伸。",
+      "kind": "analysis",
+      "claim_ids": ["C2"]
+    },
+    {
+      "id": "trust_01",
+      "section": "trust",
+      "headline": "03｜信任，來自可觀察與可驗證",
+      "text": "第三，把信任放進架構。講稿提到，要看得見 AI 做了什麼，能獨立驗證，並控制它能做什麼。",
+      "kind": "source",
+      "claim_ids": ["C3"]
+    },
+    {
+      "id": "trust_02",
+      "section": "trust",
+      "headline": "權限、審批、紀錄，一起設計",
+      "text": "因此，權限、審批和執行紀錄，應與業務流程一起設計。流暢的回答，仍需要證據與驗證。",
+      "kind": "analysis",
+      "claim_ids": ["C3"]
+    },
+    {
+      "id": "takeaway_01",
+      "section": "takeaway",
+      "headline": "人的目標 × 組織知識 × 可信執行",
+      "text": "一句話：人的目標、組織知識、可信執行，三者一起設計。",
+      "kind": "analysis",
+      "claim_ids": ["C1", "C2", "C3"]
+    },
+    {
+      "id": "sources_01",
+      "section": "sources",
+      "headline": "官方講稿為依據，實務建議為本片解讀",
+      "text": "本片是依官方講稿整理的原創中文解讀，使用合成旁白，並非納德拉原聲。來源見畫面及隨附說明。",
+      "kind": "disclosure",
+      "claim_ids": ["C1", "C2", "C3"]
+    }
+  ]
+}
